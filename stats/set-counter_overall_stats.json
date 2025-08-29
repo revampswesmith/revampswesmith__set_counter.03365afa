@@ -1,0 +1,13 @@
+{
+    "benchmark": "set-counter",
+    "passed_tests": [
+        "testConstructor0",
+        "testSize",
+        "testAdd",
+        "testRemove"
+    ],
+    "total_tests": 4,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/set-counter/build/libs/set-counter-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/set-counter/stats",
+    "failed": []
+}
